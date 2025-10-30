@@ -64,10 +64,10 @@ if st.button("Analyze"):
     stalls = calculate_stalls(parsed)
     st.success(f"**Total Stalls : {stalls}**")
 
-    """with st.expander("View Parsed Instructions"):
-        for i, p in enumerate(parsed):
-            if p:
-                st.write(f"**Instruction {i+1}:** {p['op']}")
-                st.write(f"Reads → {p['reads']}, Writes → {p['writes']}")
-                st.markdown("---")"""
+    #with st.expander("View Parsed Instructions"):
+        #for i, p in enumerate(parsed):
+            #if p:
+                #st.write(f"**Instruction {i+1}:** {p['op']}")
+                #st.write(f"Reads → {p['reads']}, Writes → {p['writes']}")
+                #st.markdown("---")
 
